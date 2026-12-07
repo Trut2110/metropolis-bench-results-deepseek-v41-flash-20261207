@@ -1,0 +1,6 @@
+# never commit the soundtrack
+Beautiful World (2021 Remastered).flac
+*.flac
+
+# the browser bundle is part of the workspace, not the work
+LibreWolf/
