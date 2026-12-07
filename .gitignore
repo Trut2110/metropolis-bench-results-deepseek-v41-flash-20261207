@@ -1,0 +1,7 @@
+# never commit the soundtrack
+*.flac
+# local captures and stills
+cap/
+shot*.png
+*.mkv
+*.wav
